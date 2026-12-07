@@ -67,6 +67,18 @@ func (mr *MockClientMockRecorder) Connect() *gomock.Call {
 	return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "Connect", reflect.TypeOf((*MockClient)(nil).Connect))
 }
 
+// DeleteRoute mocks base method.
+func (m *MockClient) DeleteRoute(topic string) {
+	m.ctrl.T.Helper()
+	m.ctrl.Call(m, "DeleteRoute", topic)
+}
+
+// DeleteRoute indicates an expected call of DeleteRoute.
+func (mr *MockClientMockRecorder) DeleteRoute(topic any) *gomock.Call {
+	mr.mock.ctrl.T.Helper()
+	return mr.mock.ctrl.RecordCallWithMethodType(mr.mock, "DeleteRoute", reflect.TypeOf((*MockClient)(nil).DeleteRoute), topic)
+}
+
 // Disconnect mocks base method.
 func (m *MockClient) Disconnect(quiesce uint) {
 	m.ctrl.T.Helper()
