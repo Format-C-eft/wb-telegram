@@ -4,7 +4,7 @@ go 1.26
 
 require (
 	github.com/eclipse/paho.mqtt.golang v1.5.2
-	github.com/go-telegram/bot v1.31.0
+	github.com/go-telegram/bot v1.31.1
 	go.uber.org/mock v0.6.0
 )
 
